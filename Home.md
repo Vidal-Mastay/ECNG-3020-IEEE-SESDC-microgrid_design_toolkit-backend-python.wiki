@@ -14,4 +14,4 @@ The scope of this implementation is limited to only executing the developed fram
 The implementation produces a list of component selection, costs outputs and solution configuration.
 
 ## Navigation
-See the following for further information on method design 
+See the following for further information on CSV format,method design,workflow examples and python code. 
