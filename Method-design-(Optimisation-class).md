@@ -49,4 +49,7 @@ This method clears additional constraints. Used to reset problem to only conside
 ## 5. Component_list(self)
 This method accepts the index of any type of generation for omission. Firstly, the accepted index is validated to ensure it corresponds to one of the three predefined types of generation (PV, Wind, Diesel). If the corresponding index is found all models corresponding to that index are constrained to 0. Additionally, the slack area variable is implemented in this method to allow the optimiser to execute at the cost of increasing the required area(requires user to check if slack is being used).
 
+## 6. omit_generation(self,generation_type)
+This method accepts the index of any type of generation for omission. Firstly, the accepted index is validated to ensure it corresponds to one of the three predefined types of generation (PV, Wind, Diesel). If the corresponding index is found all models corresponding to that index are constrained to 0. Additionally, the slack area variable is implemented in this method to allow the optimiser to execute at the cost of increasing the required area (requires user to check if slack is being used).
+
 
