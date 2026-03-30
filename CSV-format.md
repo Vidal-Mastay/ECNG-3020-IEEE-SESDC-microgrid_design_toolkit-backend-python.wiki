@@ -13,6 +13,6 @@ The headings are case sensitive and must be entered exactly as shown above. The 
 8.	Area of model(float)- The unit area of the model in m^2.
 9.	DustP, WindP, SolarP, HumidityP(float)- The environmental derating on the power rating of the component
 10.	DustL, WindL, SolarL, HumidityL(float)- The environmental deratings on the lifetime of the model.
-11.	Maintenance(float)-The maintenance factor value
+11.	Maintenance(float)-The maintenance factor value used uprate the lifetime of a model.
 
 It should be noted that Components data are case sensitve. See here for Component information.
