@@ -1,0 +1,1 @@
+The developed methods serve to execute the formulation of the developed framework with regards to MG component selection and sizing. The implementation methods are grouped under two classes. A read in class which handles matrix formulation and data initialisation as well as an optimisation class which contains methods that implement and execute the optimisation framework.
