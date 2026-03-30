@@ -14,4 +14,4 @@ The scope of this implementation is limited to only executing the developed fram
 The implementation produces a list of component selection, costs outputs and solution configuration.
 
 ## Navigation
-See the following for further information on [CSV format](https://github.com/Vidal-Mastay/ECNG-3020-IEEE-SESDC-microgrid_design_toolkit-backend-python/wiki/CSV-format),method design for classes [DataRead](url),[Optimisation](url)workflow examples and python code. 
+See the following for further information on [CSV format](https://github.com/Vidal-Mastay/ECNG-3020-IEEE-SESDC-microgrid_design_toolkit-backend-python/wiki/CSV-format),method design for classes [DataRead](https://github.com/Vidal-Mastay/ECNG-3020-IEEE-SESDC-microgrid_design_toolkit-backend-python/wiki/Method-design-(DataRead-class)),[Optimisation](url)workflow examples and python code. 
