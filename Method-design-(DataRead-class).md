@@ -20,6 +20,9 @@ A dictionary is initialised to relax inter-component constraints in the model_va
 Lastly the read_in method initialises all the matrices and applies the aggregated derating effects to the rated model parameters. 
 The flow chart below represents this:
 
+<img width="441" height="974" alt="image" src="https://github.com/user-attachments/assets/0eaddf0e-bc6f-4ef6-bc60-44d23d11dc84" />
+
+
 
 
 
