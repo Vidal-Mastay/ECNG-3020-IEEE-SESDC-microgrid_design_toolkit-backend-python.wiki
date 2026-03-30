@@ -1,6 +1,6 @@
 # Method design 
 
-## 1 __init__(self):
+## __init__(self):
 
 This method (constructor) initialises various instance variables to be used by methods in the current class. The list of all variables initialised for this class and it’s methods are described below:
 | Variable   | Description |
