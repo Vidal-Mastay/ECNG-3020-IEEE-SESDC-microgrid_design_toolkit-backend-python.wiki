@@ -12,3 +12,6 @@ The scope of this implementation is limited to only executing the developed fram
 5.	Solving the formulated problem 
 6.	Executing workflows of developed functions.
 The implementation produces a list of component selection, costs outputs and solution configuration.
+
+## Navigation
+See the following for further information on method design 
