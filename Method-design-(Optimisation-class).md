@@ -9,8 +9,8 @@ This constructor initialises various instance variables to be used by methods in
 | solution_area_required | An expression calculating the cumulative area of all selected types of generation. |
 |area_limit|The area limit for microgrid solution.|
 |area_slack|A decision variable that enables the optimiser to calculate solutions by accounting for additional (slack area).|
-|component_capex|The unit CAPEX based on selected components and model quantities.|
-|labour_capex|The labour CAPEX based on selected components and model quantities.|
+|component_capex|The CAPEX based on total selected components and model quantities.|
+|labour_capex|The labour CAPEX based on total selected components and model quantities.|
 |Replacementunits|Matrix that stores the quantity of replacements models required.|
 |replacement_cost|The total costs for replacement models.|
 |om_total_cost|Expression for operational and maintenance cost for the entire project lifetime.|
@@ -37,8 +37,8 @@ This method uses accepted parameter in conjunction with earlier developed matric
 |Heatrate|Average heat rate value of the fuel.|
 |Fuel_cost|Cost of the fuel in /MMBTU.|
 
-The first expressions defined is the decision variable matrix. The dimensions of this matrix are based on the number of components and maximum number of models from the read_in class. The expressions that are defined from this point onwards utilise the decision variable matrix. Expressions for CAPEX are defined as the sum of CAPEX expressions for components and CAPEX expressions for labour to install the models. The OPEX expression is defined as sum of operational and maintenance cost, the total cost of fuel and costs of replacements. 
-Following the expressions for costs are the expressions for constraints. The base constraints expressions defined the framework are then implemented. If the user choses to include battery storage, then intercomponent constraints to model behaviour between batteries, power management devices and generation are also included as base constraints.
+The first expressions defined is the decision variable matrix. The dimensions of this matrix are based on the number of components and maximum number of models from the read_in class. The expressions that are defined from this point onwards utilise the decision variable matrix. CAPEX consists of cost expressions for components and cost expressions for labour to install the models. The OPEX expression is defined as sum of operational and maintenance cost, the total cost of fuel and costs of replacements. 
+Expressions for constraints are then developed. The base constraints expressions defined from the framework are then implemented. If the user choses to include battery storage, then intercomponent constraints to model behaviour between batteries, power management devices and generation are also included as base constraints.
 
 ## 3.Solving(self)
 This method constructs and solves the formulated problem by combining all defined constraints with the objective function (goal) and executes it using the selected solver.
