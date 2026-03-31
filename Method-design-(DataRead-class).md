@@ -4,6 +4,28 @@
 
 This method (constructor) initialises various instance variables to be used by methods in the current class. The list of all variables initialised for this class and it’s methods are described below:
 
+|Variable|Definition|
+------
+|CSV_file|Variable used to reference the dataframe created from the CSV.|
+|PV_index|Index corresponding to photovoltaic component in the data frame, used to reference its position in matrices|
+|WT_index|Index corresponding to wind turbine component in the data frame|
+|DG_index|Index corresponding to Diesel generator component in the data frame|
+|INV_index|Index corresponding to Inverter component in the data frame|
+|BAT_index|Index corresponding to battery component in the data frame|
+|PV_cc_index|Index corresponding to PV charge controller component in the data frame.|
+|WT_cc_index|Index corresponding to wind turbine charge controller component in the data frame.|
+|DG_cc_index|Index corresponding to Diesel generator converter component in the data frame.|
+|model_unit_cost|Matrix that stores the unit cost for each model.|
+|model_power_rating|Matrix that stores the power rating for each model.|
+|rated_lifetime|Matrix that stores the rated lifetime for each model.|
+|model_unit_area|Matrix that stores the unit area for each model.|
+|labour_cost|Matrix that stores the labour costs to install for each model.|
+|maintenance_factor|Matrix that stores the maintenance factor to install for each model.|
+|model_maintenance_cost|Matrix that stores the maintenance cost for each model.|
+|number_of_components|The number of unique components in the CSV. Used to set the rows for each matrix.|
+|number_of_models|The maximum number of models in the CSV. Used to set the columns for each matrix.|
+|model_effective_power|Matrix that stores the effective power for each model. Calculated by applying the aggregated power derating effects to the model_power_rating.|
+|||
 
 ## whitespace_remover(data_frame)
 This function removes whitespace from the CSV (Geeksforgeeks,2025). This assists in preventing sensitive errors due to whitespace. It iterates through each column and checks if the datatype in the data frame is any datatype. If it is it removes the whitespace using the str.strip function
