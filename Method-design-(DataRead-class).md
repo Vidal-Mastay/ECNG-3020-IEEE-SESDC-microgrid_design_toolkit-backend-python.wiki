@@ -25,7 +25,8 @@ This method (constructor) initialises various instance variables to be used by m
 |number_of_components|The number of unique components in the CSV. Used to set the rows for each matrix.|
 |number_of_models|The maximum number of models in the CSV. Used to set the columns for each matrix.|
 |model_effective_power|Matrix that stores the effective power for each model. Calculated by applying the aggregated power derating effects to the model_power_rating.|
-|||
+|model_effective_lifetime|Matrix that stores the effective lifetime for each model. Calculated by applying the aggregated lifetime derating effects to the rated lifetime matrix|
+|Intercomponent_constraints|Dictionary used to relax intercomponent constraints in later methods.|
 
 ## whitespace_remover(data_frame)
 This function removes whitespace from the CSV (Geeksforgeeks,2025). This assists in preventing sensitive errors due to whitespace. It iterates through each column and checks if the datatype in the data frame is any datatype. If it is it removes the whitespace using the str.strip function
