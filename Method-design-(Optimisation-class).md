@@ -11,7 +11,7 @@ This constructor initialises various instance variables to be used by methods in
 |area_slack|A decision variable that enables the optimiser to calculate solutions by accounting for additional (slack area).|
 |component_capex|The CAPEX based on total selected components and model quantities.|
 |labour_capex|The labour CAPEX based on total selected components and model quantities.|
-|Replacementunits|Matrix that stores the quantity of replacements models required.|
+|replacement_units|Matrix that stores the quantity of replacements models required.|
 |replacement_cost|The total costs for replacement models.|
 |om_total_cost|Expression for operational and maintenance cost for the entire project lifetime.|
 |total_fuel_cost|Total cost for fuel|
