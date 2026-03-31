@@ -5,7 +5,7 @@
 This method (constructor) initialises various instance variables to be used by methods in the current class. The list of all variables initialised for this class and it’s methods are described below:
 
 |Variable|Definition|
-------
+| -------- | ------- |
 |CSV_file|Variable used to reference the dataframe created from the CSV.|
 |PV_index|Index corresponding to photovoltaic component in the data frame, used to reference its position in matrices|
 |WT_index|Index corresponding to wind turbine component in the data frame|
