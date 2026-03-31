@@ -38,7 +38,7 @@ This method uses accepted parameter in conjunction with earlier developed matric
 |Fuel_cost|Cost of the fuel in /MMBTU.|
 
 The first expressions defined is the decision variable matrix. The dimensions of this matrix are based on the number of components and maximum number of models from the read_in class. The expressions that are defined from this point onwards utilise the decision variable matrix. CAPEX consists of cost expressions for components and cost expressions for labour to install the models. The OPEX expression is defined as sum of operational and maintenance cost, the total cost of fuel and costs of replacements. 
-Expressions for constraints are then developed. The base constraints expressions defined from the framework are then implemented. If the user choses to include battery storage, then intercomponent constraints to model behaviour between batteries, power management devices and generation are also included as base constraints.
+Expressions for constraints are then developed. The base constraints expressions defined from the framework are then implemented. If the user choses to include battery storage, then intercomponent constraints to model behaviour between batteries, power management devices and generation are also included as base constraints. The flow chart below shows an over view of this:
 
 ## 3.Solving(self)
 This method constructs and solves the formulated problem by combining all defined constraints with the objective function (goal) and executes it using the selected solver.
