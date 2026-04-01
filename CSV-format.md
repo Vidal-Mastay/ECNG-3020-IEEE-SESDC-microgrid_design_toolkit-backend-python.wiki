@@ -15,4 +15,15 @@ The headings are case sensitive and must be entered exactly as shown above. The 
 10.	DustL, WindL, SolarL, HumidityL(float)- The environmental deratings on the lifetime of the model.
 11.	Maintenance(float)-The maintenance factor value used uprate the lifetime of a model.
 
-It should be noted that Components data are case sensitve. See here for Component information.
+It should be noted that Components data are case sensitve. 
+
+The list of accepted components currently types are:
+'PV'
+'Wind turbine'
+'Diesel Generator'
+'Inverter'
+'Energy storage'
+'Solar Power management'
+'Wind Power management'
+'Generator Power management'
+
